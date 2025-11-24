@@ -1,6 +1,13 @@
 <h1>Stupid Coaching</h1>
 
-<p><strong>You:</strong> <%= @question %></p>
-<p><strong>Coach:</strong> <%= @answer %></p>
+<div class="border-start ps-3 mb-4">
+  <p class="mb-1"><%= @question %></p>
+  <p class="text-muted">—You</p>
+</div>
 
-<a href="/ask">Ask a new question</a>
+<div class="p-3 mb-4" style="background-color: #fff9db;">
+  <p class="fw-bold mb-1"><%= @answer %></p>
+  <p class="text-muted">—Your coach</p>
+</div>
+
+<%= link_to "Ask a new question", "/ask", class: "text-primary" %>
